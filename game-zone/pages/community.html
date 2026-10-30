@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GameZone 社区：游戏讨论、攻略分享与创意工坊。">
+    <title>社区 - GameZone</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .community-page { padding-top: 90px; min-height: 100vh; }
+        .community-header { padding: 40px 0 20px; border-bottom: 1px solid var(--dark-300); margin-bottom: 30px; }
+        .community-header h1 { font-size: 2rem; margin-bottom: 8px; }
+        .community-header p { color: var(--gray); }
+        .community-layout { display: flex; gap: 30px; padding-bottom: 60px; }
+        .thread-list { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+        .thread { display: flex; gap: 16px; background: var(--dark-200); padding: 18px 20px; border-radius: 12px; transition: all 0.3s; }
+        .thread:hover { background: var(--dark-300); }
+        .thread .avatar { width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; }
+        .thread .body { flex: 1; min-width: 0; }
+        .thread .body h4 { font-size: 1.05rem; margin-bottom: 6px; }
+        .thread .body h4 a { color: var(--light); text-decoration: none; }
+        .thread .body h4 a:hover { color: var(--primary-light); }
+        .thread .meta { color: var(--gray); font-size: 0.85rem; display: flex; gap: 14px; flex-wrap: wrap; }
+        .thread .tag { background: rgba(108, 92, 231, 0.2); color: var(--primary-light); padding: 2px 10px; border-radius: 10px; font-size: 0.75rem; }
+        .thread .count { text-align: center; color: var(--gray); font-size: 0.85rem; flex-shrink: 0; }
+        .thread .count strong { display: block; color: var(--light); font-size: 1.2rem; }
+        .community-sidebar { width: 280px; flex-shrink: 0; display: flex; flex-direction: column; gap: 20px; }
+        .side-card { background: var(--dark-200); border-radius: 12px; padding: 20px; }
+        .side-card h3 { font-size: 0.85rem; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; }
+        .side-card ul { list-style: none; }
+        .side-card li { padding: 8px 0; border-bottom: 1px solid var(--dark-300); font-size: 0.9rem; }
+        .side-card li:last-child { border-bottom: none; }
+        .side-card li a { color: var(--light); text-decoration: none; }
+        .side-card li a:hover { color: var(--primary-light); }
+        .side-card .stat { display: flex; justify-content: space-between; color: var(--gray); font-size: 0.9rem; padding: 6px 0; }
+        .side-card .stat strong { color: var(--light); }
+        .post-btn { display: block; width: 100%; padding: 12px; background: var(--gradient-primary); border: none; border-radius: 8px; color: white; font-weight: 600; cursor: pointer; font-size: 0.95rem; }
+        @media (max-width: 900px) { .community-layout { flex-direction: column; } .community-sidebar { width: 100%; } }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">GameZone</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">商店</a></li>
+                    <li><a href="library.html">游戏库</a></li>
+                    <li><a href="community.html" class="active">社区</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="login.html" class="user-btn">登录</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="community-page">
+        <div class="container">
+            <div class="community-header">
+                <h1>社区</h1>
+                <p>讨论、攻略与创意工坊，今日新增 326 个帖子</p>
+            </div>
+            <div class="community-layout">
+                <div class="thread-list">
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">🧙</div>
+                        <div class="body">
+                            <h4><a href="#">【攻略】艾尔登法环 DLC 全 Boss 无伤思路整理（持续更新）</a></h4>
+                            <div class="meta"><span class="tag">攻略</span><span>夜风</span><span>2 小时前</span></div>
+                        </div>
+                        <div class="count"><strong>482</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #11998e, #38ef7d);">🎯</div>
+                        <div class="body">
+                            <h4><a href="#">博德之门3 第三章卡顿严重，有人遇到同样问题吗？</a></h4>
+                            <div class="meta"><span class="tag">求助</span><span>Lumen</span><span>3 小时前</span></div>
+                        </div>
+                        <div class="count"><strong>57</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">🎨</div>
+                        <div class="body">
+                            <h4><a href="#">[创意工坊] 赛博朋克 2088 高清材质包 v2.3 发布</a></h4>
+                            <div class="meta"><span class="tag">创意工坊</span><span>像素猫</span><span>5 小时前</span></div>
+                        </div>
+                        <div class="count"><strong>213</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">🕹️</div>
+                        <div class="body">
+                            <h4><a href="#">本周特惠值得入手的 5 款游戏，附个人评分</a></h4>
+                            <div class="meta"><span class="tag">讨论</span><span>老K</span><span>昨天</span></div>
+                        </div>
+                        <div class="count"><strong>128</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #fa709a, #fee140);">🏆</div>
+                        <div class="body">
+                            <h4><a href="#">荒野大镖客2 全成就达成，分享几个容易漏掉的点</a></h4>
+                            <div class="meta"><span class="tag">攻略</span><span>Rusty</span><span>昨天</span></div>
+                        </div>
+                        <div class="count"><strong>96</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">💬</div>
+                        <div class="body">
+                            <h4><a href="#">最终幻想XVII 发售前瞻：从试玩版看战斗系统改动</a></h4>
+                            <div class="meta"><span class="tag">讨论</span><span>Chocobo</span><span>2 天前</span></div>
+                        </div>
+                        <div class="count"><strong>341</strong>回复</div>
+                    </div>
+                    <div class="thread">
+                        <div class="avatar" style="background: linear-gradient(135deg, #30cfd0, #330867);">🔧</div>
+                        <div class="body">
+                            <h4><a href="#">客户端 3.2 更新后下载速度变慢的解决办法</a></h4>
+                            <div class="meta"><span class="tag">求助</span><span>Mint</span><span>3 天前</span></div>
+                        </div>
+                        <div class="count"><strong>42</strong>回复</div>
+                    </div>
+                </div>
+                <aside class="community-sidebar">
+                    <div class="side-card">
+                        <button class="post-btn">发布新帖</button>
+                    </div>
+                    <div class="side-card">
+                        <h3>热门板块</h3>
+                        <ul>
+                            <li><a href="community.html">讨论区</a></li>
+                            <li><a href="#">攻略与心得</a></li>
+                            <li><a href="community.html">创意工坊</a></li>
+                            <li><a href="#">求助与反馈</a></li>
+                            <li><a href="#">直播与活动</a></li>
+                        </ul>
+                    </div>
+                    <div class="side-card">
+                        <h3>社区数据</h3>
+                        <div class="stat"><span>注册用户</span><strong>1,284,506</strong></div>
+                        <div class="stat"><span>在线用户</span><strong>23,418</strong></div>
+                        <div class="stat"><span>今日帖子</span><strong>326</strong></div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注册 - StreamBox</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header class="header" style="background: transparent;">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">▶</span>
+                <span>StreamBox</span>
+            </a>
+        </nav>
+    </header>
+
+    <div class="login-page">
+        <div class="login-card">
+            <h1>注册</h1>
+            <p style="color: #8c8c8c; margin-bottom: 28px;">使用会员激活码创建账户</p>
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="用户名">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="电子邮箱">
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="设置密码">
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="确认密码">
+                </div>
+                <div class="form-group">
+                    <input type="text" class="activation-code" placeholder="会员激活码" maxlength="19" style="letter-spacing: 1px;">
+                </div>
+                <p style="color: #737373; font-size: 0.8rem; margin: -8px 0 18px; line-height: 1.6;">激活码为 16 位，形如 8F2K-9Q7W-3ZP4-LM6D，购买套餐或礼品卡后通过邮件发送。</p>
+                <div style="margin-bottom: 20px;">
+                    <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; color: #8c8c8c; font-size: 0.9rem;">
+                        <input type="checkbox" style="width: auto; margin-top: 4px;">
+                        <span>我同意 StreamBox 的 <a href="terms.html" style="color: #fff;">服务条款</a> 和 <a href="privacy.html" style="color: #fff;">隐私政策</a></span>
+                    </label>
+                </div>
+                <button type="submit" class="login-btn">注册</button>
+            </form>
+            <div style="margin-top: 40px; color: #737373;">
+                <p>已有账户？ <a href="login.html" style="color: #fff;">立即登录</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.querySelector('.login-card form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var form = this;
+            var code = form.querySelector('.activation-code');
+            var pw = form.querySelectorAll('input[type="password"]');
+            var btn = form.querySelector('button[type="submit"]');
+            var v = code.value.trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+            if (pw[0].value !== pw[1].value) { siteUI.formError(form, '两次输入的密码不一致'); return; }
+            if (v.length !== 16) { siteUI.formError(form, '请输入 16 位激活码'); return; }
+            btn.disabled = true;
+            btn.textContent = '正在校验激活码…';
+            setTimeout(function() {
+                btn.disabled = false; btn.textContent = '注册';
+                siteUI.dialog({ title: '激活码无效', text: '激活码 ' + v.replace(/(.{4})(?=.)/g, '$1-') + ' 不存在或已被兑换。请核对后重试；如通过第三方购买，请联系卖家。', cancel: '重新输入' });
+            }, 1200);
+        });
+    </script>
+</body>
+</html>

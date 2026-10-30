@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CloudDrive 如何保护您的数据：传输与静态加密、访问控制、合规与漏洞响应。">
+    <title>安全说明 - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="features.html">功能</a></li>
+                <li><a href="pricing.html">价格</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">登录</a>
+                <a href="register.html" class="btn btn-primary">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 60px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.8rem; margin-bottom: 16px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">安全说明</h1>
+            <p style="font-size: 1.15rem; color: #718096; max-width: 680px; margin: 0 auto;">安全不是一项功能，而是我们做每个决定时的前提。下面是我们在做的事。</p>
+        </div>
+    </section>
+    <section style="padding: 60px 20px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">传输加密</h3>
+                    <p style="color: #718096; line-height: 1.7;">所有客户端与服务器之间的通信使用 TLS 1.3，并启用 HSTS 与证书固定。</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">静态加密</h3>
+                    <p style="color: #718096; line-height: 1.7;">文件分块后以 AES-256 加密存储，密钥由独立的密钥管理服务托管并定期轮换。</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">端到端加密</h3>
+                    <p style="color: #718096; line-height: 1.7;">开启后密钥仅在您的设备上生成与保存，服务器无法解密文件内容。</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">账户保护</h3>
+                    <p style="color: #718096; line-height: 1.7;">支持 TOTP 与硬件密钥两步验证，异地登录通知，可随时查看并注销活跃会话。</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">基础设施</h3>
+                    <p style="color: #718096; line-height: 1.7;">多可用区部署，每日异地备份，关键操作全部留痕并接受独立审计。</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">合规</h3>
+                    <p style="color: #718096; line-height: 1.7;">已通过 ISO 27001 与等保三级，可按企业客户需要提供审计报告。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="padding: 60px 20px; background: #f7fafc;">
+        <div class="container">
+            <h2 class="section-title">漏洞报告</h2>
+            <p style="color: #718096; max-width: 680px; margin: 24px auto 0; text-align: center; line-height: 1.8;">如果您发现了安全问题，请发送至 <strong>security@clouddrive.com</strong>，我们会在 24 小时内确认并在修复后公开致谢。请勿在修复前公开披露。</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

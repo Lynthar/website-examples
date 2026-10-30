@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CloudDrive 开放 API：通过 REST 接口管理文件、分享与团队成员。">
+    <title>开发者 API - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="features.html">功能</a></li>
+                <li><a href="pricing.html">价格</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">登录</a>
+                <a href="register.html" class="btn btn-primary">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 60px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.8rem; margin-bottom: 16px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">开发者 API</h1>
+            <p style="font-size: 1.15rem; color: #718096; max-width: 680px; margin: 0 auto;">用标准的 REST 接口把 CloudDrive 集成到你的工作流里。所有请求通过 HTTPS 发送，使用 OAuth 2.0 授权。</p>
+        </div>
+    </section>
+    <section style="padding: 60px 20px;">
+        <div class="container">
+            <h2 class="section-title">快速开始</h2>
+            <pre style="background: #1a202c; color: #e2e8f0; padding: 24px; border-radius: 12px; overflow-x: auto; margin-top: 30px; font-size: 0.9rem; line-height: 1.6;"><code>curl https://api.clouddrive.example/v2/files \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
+  -H "Accept: application/json"</code></pre>
+            <p style="color: #718096; margin-top: 16px;">在 <a href="register.html" style="color: #667eea;">注册</a> 后进入控制台的「开发者」页面即可创建应用并获取凭据。免费版每日 1,000 次调用，专业版及以上不限。</p>
+        </div>
+    </section>
+    <section style="padding: 60px 20px; background: #f7fafc;">
+        <div class="container">
+            <h2 class="section-title">常用接口</h2>
+            <div style="overflow-x: auto; margin-top: 30px;">
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <thead><tr style="background: #edf2f7; text-align: left;"><th style="padding: 14px 18px;">方法</th><th style="padding: 14px 18px;">路径</th><th style="padding: 14px 18px;">说明</th></tr></thead>
+                    <tbody style="color: #4a5568;">
+                        <tr><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">GET</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">/v2/files</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">列出目录内容</td></tr>
+                        <tr><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">POST</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">/v2/files/upload</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">上传文件（支持分片）</td></tr>
+                        <tr><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">POST</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">/v2/shares</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">创建分享链接</td></tr>
+                        <tr><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">GET</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">/v2/files/{id}/versions</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">查看历史版本</td></tr>
+                        <tr><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">DELETE</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">/v2/files/{id}</td><td style="padding: 14px 18px; border-top: 1px solid #e2e8f0;">移入回收站</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系 CloudDrive 团队，获取产品咨询、技术支持与商务合作。">
+    <title>联系我们 - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="features.html">功能</a></li>
+                <li><a href="pricing.html">价格</a></li>
+                <li><a href="about.html">关于</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">登录</a>
+                <a href="register.html" class="btn btn-primary">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 60px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.8rem; margin-bottom: 16px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">联系我们</h1>
+            <p style="font-size: 1.15rem; color: #718096; max-width: 680px; margin: 0 auto;">无论是使用问题、功能建议还是商务合作，都欢迎与我们联系。工作日 9:00–18:00 回复，通常不超过一个工作日。</p>
+        </div>
+    </section>
+    <section style="padding: 60px 20px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">客服支持</h3>
+                    <p style="color: #718096; line-height: 1.7;">support@clouddrive.com<br>400-860-1234（工作日 9:00–18:00）</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">商务合作</h3>
+                    <p style="color: #718096; line-height: 1.7;">sales@clouddrive.com<br>企业版、教育优惠与渠道合作</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">公司地址</h3>
+                    <p style="color: #718096; line-height: 1.7;">北京市海淀区中关村科技园<br>创新大厦 12 层</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="padding: 60px 20px; background: #f7fafc;">
+        <div class="container">
+            <div style="max-width: 640px; margin: 0 auto;">
+                <h2 class="section-title">留言给我们</h2>
+                <form id="contactForm" style="display: flex; flex-direction: column; gap: 16px; margin-top: 30px;">
+                    <input type="text" placeholder="您的姓名" required style="padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem;">
+                    <input type="email" placeholder="邮箱地址" required style="padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem;">
+                    <textarea placeholder="请描述您的问题或建议" rows="5" required style="padding: 14px 16px; border: 1px solid #e2e8f0; border-radius: 8px; font-size: 1rem; resize: vertical;"></textarea>
+                    <button type="submit" class="btn btn-primary" style="align-self: flex-start;">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.reset();
+            showNotification('留言已收到，我们会在一个工作日内回复', 'success');
+        });
+    </script>
+</body>
+</html>
