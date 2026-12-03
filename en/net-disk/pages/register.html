@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - NetDisk</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-left">
+            <div class="auth-form-container">
+                <a href="../index.html" class="logo" style="margin-bottom: 40px;">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <rect width="40" height="40" rx="8" fill="#0052CC"/>
+                            <path d="M12 20L20 12L28 20L20 28L12 20Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <span>NetDisk</span>
+                </a>
+                <h1>Create a business account</h1>
+                <p class="subtitle">Tell us about your company and a solutions consultant will set up your 30-day trial.</p>
+
+                <form class="auth-form">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label>First name</label>
+                            <input type="text" placeholder="Jane" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last name</label>
+                            <input type="text" placeholder="Smith" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Work email</label>
+                        <input type="email" placeholder="name@company.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Company name</label>
+                        <input type="text" placeholder="Your company name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Team size</label>
+                        <select style="width: 100%; padding: 12px 16px; border: 1px solid #C1C7D0; border-radius: 4px; font-size: 1rem;">
+                            <option>1-10 people</option>
+                            <option>11-50 people</option>
+                            <option>51-200 people</option>
+                            <option>201-500 people</option>
+                            <option>500+ people</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Create a password</label>
+                        <input type="password" placeholder="At least 8 characters" required>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 0.85rem; color: #5E6C84;">
+                            <input type="checkbox" style="width: auto; margin-top: 3px;" required>
+                            <span>I agree to the NetDisk <a href="terms.html" style="color: #0052CC;">Terms of Service</a> and <a href="privacy.html" style="color: #0052CC;">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-block" style="padding: 14px;">Start free trial</button>
+                </form>
+                <div class="apply-done" style="display: none; background: #E3FCEF; border: 1px solid #ABF5D1; border-radius: 4px; padding: 22px 24px; color: #172B4D; line-height: 1.7;">
+                    <strong style="display: block; font-size: 1.05rem; margin-bottom: 6px;">Request received</strong>
+                    Your reference number is <strong class="apply-no"></strong>. A solutions consultant will contact you at <span class="apply-mail"></span> within 1–2 business days to confirm your requirements, then set up your trial and send your login details.
+                </div>
+
+                <p style="text-align: center; margin-top: 32px; color: #5E6C84; font-size: 0.9rem;">
+                    Already have an account? <a href="login.html" style="color: #0052CC; text-decoration: none; font-weight: 500;">Log in</a>
+                </p>
+            </div>
+        </div>
+        <div class="auth-right">
+            <div class="auth-info">
+                <h2>Bring your business to the cloud</h2>
+                <p>Trusted by more than 500 businesses</p>
+                <div style="margin-top: 40px; display: flex; flex-direction: column; gap: 20px; text-align: left; max-width: 300px;">
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center;">✓</div>
+                        <span style="opacity: 0.9;">30-day free trial</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center;">✓</div>
+                        <span style="opacity: 0.9;">No credit card required</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 16px;">
+                        <div style="width: 40px; height: 40px; background: rgba(255,255,255,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center;">✓</div>
+                        <span style="opacity: 0.9;">Cancel anytime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+    <script>
+        document.querySelector('.auth-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var form = this;
+            var email = form.querySelector('input[type="email"]');
+            var pw = form.querySelector('input[type="password"]');
+            var btn = form.querySelector('button[type="submit"]');
+            var free = ['gmail.com','outlook.com','hotmail.com','yahoo.com','icloud.com','live.com','protonmail.com','aol.com','gmx.com','mail.com','msn.com','me.com','zoho.com','yandex.com'];
+            var domain = (email.value.split('@')[1] || '').toLowerCase();
+            if (!validateEmail(email.value)) { showError(email, 'Please enter a valid work email'); return; }
+            if (free.indexOf(domain) !== -1) { showError(email, 'Please use your work email. Personal addresses such as gmail.com, outlook.com or yahoo.com are not accepted.'); return; }
+            if (pw.value.length < 8) { showError(pw, 'Password must be at least 8 characters'); return; }
+            btn.disabled = true;
+            btn.textContent = 'Submitting…';
+            setTimeout(function() {
+                form.style.display = 'none';
+                var done = document.querySelector('.apply-done');
+                done.querySelector('.apply-no').textContent = 'NT-' + new Date().getFullYear() + '-' + String(Math.floor(10000 + Math.random() * 90000));
+                done.querySelector('.apply-mail').textContent = email.value.trim();
+                done.style.display = 'block';
+            }, 1200);
+        });
+    </script>
+</body>
+</html>

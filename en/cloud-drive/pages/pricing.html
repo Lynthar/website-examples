@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">Log in</a>
+                <a href="register.html" class="btn btn-primary">Sign up free</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 80px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 20px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Choose the plan that's right for you</h1>
+            <p style="font-size: 1.2rem; color: #718096; max-width: 600px; margin: 0 auto 40px;">Whether it's just you or your whole team, there's a plan that fits.</p>
+
+            <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 60px;">
+                <button class="btn btn-primary" id="monthlyBtn">Monthly</button>
+                <button class="btn btn-outline" id="yearlyBtn">Yearly <span style="background: #48bb78; color: white; padding: 2px 8px; border-radius: 10px; font-size: 0.75rem; margin-left: 5px;">Save 20%</span></button>
+            </div>
+
+            <div class="pricing-cards" style="max-width: 1100px;">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0<span>/mo</span></div>
+                    <p style="color: #718096; margin-bottom: 30px;">For light personal use</p>
+                    <ul>
+                        <li>✓ 15GB of storage</li>
+                        <li>✓ Files up to 100MB</li>
+                        <li>✓ Basic file sync</li>
+                        <li>✓ Mobile apps</li>
+                        <li>✓ File sharing</li>
+                        <li>✗ Version history</li>
+                        <li>✗ Offline access</li>
+                    </ul>
+                    <a href="register.html" class="btn btn-outline" style="width: 100%;">Start for free</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Most popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$9.99<span>/mo</span></div>
+                    <p style="color: #718096; margin-bottom: 30px;">For professionals and creators</p>
+                    <ul>
+                        <li>✓ 2TB of storage</li>
+                        <li>✓ Files up to 50GB</li>
+                        <li>✓ Fast sync</li>
+                        <li>✓ Offline access</li>
+                        <li>✓ 30-day version history</li>
+                        <li>✓ Password-protected links</li>
+                        <li>✓ Priority support</li>
+                    </ul>
+                    <a href="register.html" class="btn btn-primary" style="width: 100%;">Upgrade now</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Team</h3>
+                    <div class="price">$15<span>/user/mo</span></div>
+                    <p style="color: #718096; margin-bottom: 30px;">For small teams working together</p>
+                    <ul>
+                        <li>✓ 5TB shared storage</li>
+                        <li>✓ No file size limit</li>
+                        <li>✓ Team collaboration tools</li>
+                        <li>✓ Shared folders</li>
+                        <li>✓ 180-day version history</li>
+                        <li>✓ Advanced permissions</li>
+                        <li>✓ Dedicated support</li>
+                    </ul>
+                    <a href="register.html" class="btn btn-outline" style="width: 100%;">Start free trial</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$25<span>/user/mo</span></div>
+                    <p style="color: #718096; margin-bottom: 30px;">For large organizations</p>
+                    <ul>
+                        <li>✓ Unlimited storage</li>
+                        <li>✓ Enterprise-grade security</li>
+                        <li>✓ Single sign-on (SSO)</li>
+                        <li>✓ Admin console</li>
+                        <li>✓ API access</li>
+                        <li>✓ Uptime SLA</li>
+                        <li>✓ Dedicated account manager</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline" style="width: 100%;">Contact sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px; background: #f7fafc;">
+        <div class="container">
+            <h2 class="section-title">Compare plans</h2>
+            <div style="overflow-x: auto; margin-top: 40px;">
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+                    <thead>
+                        <tr style="background: #667eea; color: white;">
+                            <th style="padding: 20px; text-align: left;">Feature</th>
+                            <th style="padding: 20px; text-align: center;">Free</th>
+                            <th style="padding: 20px; text-align: center;">Pro</th>
+                            <th style="padding: 20px; text-align: center;">Team</th>
+                            <th style="padding: 20px; text-align: center;">Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #e2e8f0;">
+                            <td style="padding: 15px 20px;">Storage</td>
+                            <td style="padding: 15px 20px; text-align: center;">15GB</td>
+                            <td style="padding: 15px 20px; text-align: center;">2TB</td>
+                            <td style="padding: 15px 20px; text-align: center;">5TB</td>
+                            <td style="padding: 15px 20px; text-align: center;">Unlimited</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e2e8f0; background: #f7fafc;">
+                            <td style="padding: 15px 20px;">Max file size</td>
+                            <td style="padding: 15px 20px; text-align: center;">100MB</td>
+                            <td style="padding: 15px 20px; text-align: center;">50GB</td>
+                            <td style="padding: 15px 20px; text-align: center;">Unlimited</td>
+                            <td style="padding: 15px 20px; text-align: center;">Unlimited</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e2e8f0;">
+                            <td style="padding: 15px 20px;">Version history</td>
+                            <td style="padding: 15px 20px; text-align: center;">-</td>
+                            <td style="padding: 15px 20px; text-align: center;">30 days</td>
+                            <td style="padding: 15px 20px; text-align: center;">180 days</td>
+                            <td style="padding: 15px 20px; text-align: center;">Unlimited</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e2e8f0; background: #f7fafc;">
+                            <td style="padding: 15px 20px;">Offline access</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #e2e8f0;">
+                            <td style="padding: 15px 20px;">Team collaboration</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 15px 20px;">API access</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✗</td>
+                            <td style="padding: 15px 20px; text-align: center;">✓</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px;">
+        <div class="container">
+            <h2 class="section-title">Frequently asked questions</h2>
+            <div style="max-width: 800px; margin: 40px auto 0;">
+                <div style="background: white; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+                        Can I change my plan at any time?
+                        <span>+</span>
+                    </div>
+                </div>
+                <div style="background: white; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+                        What payment methods do you accept?
+                        <span>+</span>
+                    </div>
+                </div>
+                <div style="background: white; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+                        What happens to my files if I cancel?
+                        <span>+</span>
+                    </div>
+                </div>
+                <div style="background: white; border-radius: 12px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+                    <div style="padding: 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600;">
+                        Is there a free trial for Enterprise?
+                        <span>+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                        </svg>
+                        <span>CloudDrive</span>
+                    </div>
+                    <p>Secure, reliable and easy-to-use cloud storage.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="features.html">Features</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="download.html">Download</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About us</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="help.html">Help Center</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

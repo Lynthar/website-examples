@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library - GameZone</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .library-page { padding-top: 90px; min-height: 100vh; }
+        .library-header { padding: 40px 0; border-bottom: 1px solid var(--dark-300); }
+        .library-stats { display: flex; gap: 40px; margin-top: 20px; }
+        .stat-box { text-align: center; }
+        .stat-box .number { font-size: 2rem; font-weight: 700; color: var(--primary-light); }
+        .stat-box .label { color: var(--gray); font-size: 0.9rem; }
+        .library-content { display: flex; gap: 30px; padding: 30px 0; }
+        .library-sidebar { width: 250px; flex-shrink: 0; }
+        .sidebar-section { margin-bottom: 30px; }
+        .sidebar-section h3 { font-size: 0.85rem; color: var(--gray); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; }
+        .sidebar-menu { list-style: none; }
+        .sidebar-menu li a { display: flex; align-items: center; gap: 12px; padding: 12px 15px; color: var(--light); text-decoration: none; border-radius: 8px; transition: all 0.3s; }
+        .sidebar-menu li a:hover, .sidebar-menu li a.active { background: var(--dark-300); color: var(--primary-light); }
+        .library-main { flex: 1; }
+        .games-list { display: flex; flex-direction: column; gap: 12px; }
+        .game-row { display: flex; align-items: center; gap: 20px; background: var(--dark-200); padding: 16px; border-radius: 12px; cursor: pointer; transition: all 0.3s; }
+        .game-row:hover { background: var(--dark-300); transform: translateX(5px); }
+        .game-row .cover { width: 120px; height: 45px; border-radius: 6px; flex-shrink: 0; }
+        .game-row .info { flex: 1; }
+        .game-row .info h4 { font-size: 1rem; margin-bottom: 4px; }
+        .game-row .info span { font-size: 0.85rem; color: var(--gray); }
+        .game-row .actions { display: flex; gap: 10px; }
+        .game-row .play-btn { padding: 10px 24px; background: var(--gradient-primary); border: none; border-radius: 6px; color: white; font-weight: 600; cursor: pointer; }
+        .empty-state { text-align: center; padding: 80px 20px; color: var(--gray); }
+        .empty-state .icon { font-size: 4rem; margin-bottom: 20px; opacity: 0.5; }
+            @media (max-width: 768px) { .library-content { flex-direction: column; } .library-sidebar { width: 100%; } .library-stats { gap: 20px; flex-wrap: wrap; } .game-row { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="../index.html" class="logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">GameZone</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Store</a></li>
+                    <li><a href="library.html" class="active">Library</a></li>
+                    <li><a href="community.html">Community</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="login.html" class="user-btn">Sign In</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="library-page">
+        <div class="container">
+            <div class="library-header">
+                <h1 style="font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; font-size: 2rem;">My Library</h1>
+                <div class="library-stats">
+                    <div class="stat-box">
+                        <div class="number">12</div>
+                        <div class="label">Games Owned</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="number">256</div>
+                        <div class="label">Hours Played</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="number">45</div>
+                        <div class="label">Achievements</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="library-content">
+                <aside class="library-sidebar">
+                    <div class="sidebar-section">
+                        <h3>Filter</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#" class="active">📚 All Games</a></li>
+                            <li><a href="#">⏰ Recent Games</a></li>
+                            <li><a href="#">⭐ Favorites</a></li>
+                            <li><a href="#">📥 Installed</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-section">
+                        <h3>Genres</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#">⚔️ Action</a></li>
+                            <li><a href="#">🧙 RPG</a></li>
+                            <li><a href="#">🎯 Shooters</a></li>
+                            <li><a href="#">🧩 Puzzle</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <div class="library-main">
+                    <div class="games-list">
+                        <div class="game-row">
+                            <div class="cover" style="background: linear-gradient(45deg, #667eea, #764ba2);"></div>
+                            <div class="info">
+                                <h4>Elden Ring</h4>
+                                <span>86 hrs played · Last played 2 days ago</span>
+                            </div>
+                            <div class="actions">
+                                <button class="play-btn">Play</button>
+                            </div>
+                        </div>
+                        <div class="game-row">
+                            <div class="cover" style="background: linear-gradient(45deg, #1a1a2e, #16213e);"></div>
+                            <div class="info">
+                                <h4>Baldur's Gate 3</h4>
+                                <span>124 hrs played · Last played 1 week ago</span>
+                            </div>
+                            <div class="actions">
+                                <button class="play-btn">Play</button>
+                            </div>
+                        </div>
+                        <div class="game-row">
+                            <div class="cover" style="background: linear-gradient(45deg, #11998e, #38ef7d);"></div>
+                            <div class="info">
+                                <h4>Red Dead Redemption 2</h4>
+                                <span>46 hrs played · Last played 1 month ago</span>
+                            </div>
+                            <div class="actions">
+                                <button class="play-btn">Play</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

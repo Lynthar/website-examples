@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - MusicFlow</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: var(--bg-primary);
+        }
+        .register-container {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            text-align: center;
+        }
+        .register-logo {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .register-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .register-subtitle {
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 16px;
+            text-align: left;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 14px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--text-primary);
+            font-size: 1rem;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--text-primary);
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            text-align: left;
+            margin: 20px 0;
+        }
+        .checkbox-group input {
+            margin-top: 4px;
+        }
+        .checkbox-group span {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+        .checkbox-group a {
+            color: var(--accent);
+        }
+        .register-btn {
+            width: 100%;
+            padding: 14px;
+            background: var(--accent);
+            border: none;
+            border-radius: 30px;
+            color: var(--bg-primary);
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .register-btn:hover {
+            transform: scale(1.02);
+            background: var(--accent-hover);
+        }
+        .register-footer {
+            margin-top: 30px;
+            color: var(--text-secondary);
+        }
+        .register-footer a {
+            color: var(--text-primary);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="register-container">
+        <div class="register-logo">🎵</div>
+        <h1 class="register-title">Join the MusicFlow beta</h1>
+        <p class="register-subtitle">MusicFlow is invite-only for now. Sign up to join the waitlist and we'll let you in as spots open.</p>
+
+        <form class="register-form">
+            <div class="form-group">
+                <label>Email address</label>
+                <input type="email" placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" placeholder="Choose a username">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password (at least 8 characters)">
+            </div>
+            <div class="form-group">
+                <label>Date of birth</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Invite code (optional)</label>
+                <input type="text" class="invite-code" placeholder="Got a code? Skip the waitlist">
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms">
+                <span>
+                    I have read and agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>
+                </span>
+            </div>
+
+            <button type="submit" class="register-btn">Sign up</button>
+        </form>
+        <div class="waitlist-done" style="display: none; background: #282828; border: 1px solid #3e3e3e; border-radius: 12px; padding: 28px; text-align: center; line-height: 1.7;">
+            <div style="font-size: 2.5rem; margin-bottom: 8px;">🎧</div>
+            <h2 style="font-size: 1.25rem; margin-bottom: 8px;">You're on the waitlist</h2>
+            <p style="color: #b3b3b3;">You're number <strong class="waitlist-no" style="color: #1db954; font-size: 1.2rem;"></strong> in line. We'll email you at <span class="waitlist-mail" style="color: #fff;"></span> as soon as a spot opens up, usually within 1–2 weeks.</p>
+        </div>
+
+        <p class="register-footer">
+            Already have an account? <a href="login.html">Log in</a>
+        </p>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.querySelector('.register-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var form = this;
+            var email = form.querySelector('input[type="email"]');
+            var code = form.querySelector('.invite-code');
+            var btn = form.querySelector('button[type="submit"]');
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { siteUI.formError(form, 'Please enter a valid email address'); return; }
+            if (!document.getElementById('terms').checked) { siteUI.formError(form, 'Please accept the Privacy Policy and Terms of Service to continue'); return; }
+            btn.disabled = true;
+            btn.textContent = code.value.trim() ? 'Checking invite code…' : 'Submitting…';
+            setTimeout(function() {
+                if (code.value.trim()) {
+                    btn.disabled = false; btn.textContent = 'Sign up';
+                    siteUI.formError(form, 'That invite code is invalid or has expired. Leave it blank to join the waitlist.');
+                    return;
+                }
+                form.style.display = 'none';
+                var done = document.querySelector('.waitlist-done');
+                done.querySelector('.waitlist-no').textContent = (2000 + Math.floor(Math.random() * 900)).toLocaleString();
+                done.querySelector('.waitlist-mail').textContent = email.value.trim();
+                done.style.display = 'block';
+            }, 1100);
+        });
+    </script>
+</body>
+</html>

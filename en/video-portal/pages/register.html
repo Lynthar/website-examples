@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up - VideoPortal</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f4f4f4; padding: 20px; }
+        .auth-card { background: white; padding: 50px; border-radius: 12px; width: 100%; max-width: 400px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .auth-logo { text-align: center; margin-bottom: 30px; }
+        .auth-logo a { display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; color: #00a1d6; font-size: 1.5rem; font-weight: 700; }
+        .auth-logo .icon { font-size: 1.5rem; }
+        .auth-title { text-align: center; margin-bottom: 30px; }
+        .auth-title h1 { font-size: 1.5rem; color: #212121; margin-bottom: 8px; }
+        .auth-title p { color: #999; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 500; color: #212121; }
+        .form-group input { width: 100%; padding: 14px 16px; border: 1px solid #e5e5e5; border-radius: 8px; font-size: 1rem; transition: all 0.3s; }
+        .form-group input:focus { outline: none; border-color: #00a1d6; }
+        .auth-btn { width: 100%; padding: 14px; background: #00a1d6; border: none; border-radius: 8px; color: white; font-size: 1rem; font-weight: 500; cursor: pointer; transition: all 0.3s; }
+        .auth-btn:hover { background: #0089b8; }
+        .auth-footer { text-align: center; margin-top: 30px; color: #999; }
+        .auth-footer a { color: #00a1d6; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="auth-page">
+        <div class="auth-card">
+            <div class="auth-logo">
+                <a href="../index.html">
+                    <span class="icon">📺</span>
+                    <span>VideoPortal</span>
+                </a>
+            </div>
+            <div class="auth-title">
+                <h1>Create your account</h1>
+                <p>Join now and find your next favorite show</p>
+            </div>
+            <form>
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" placeholder="Choose a username" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone number</label>
+                    <input type="tel" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label>Verification code</label>
+                    <div style="display: flex; gap: 12px;">
+                        <input type="text" placeholder="Enter the code" style="flex: 1;" required>
+                        <button type="button" class="code-btn" style="padding: 14px 20px; background: #f4f4f4; border: 1px solid #e5e5e5; border-radius: 8px; color: #00a1d6; cursor: pointer; white-space: nowrap;">Send code</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password (6-20 characters)" required>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; color: #666; font-size: 0.9rem;">
+                        <input type="checkbox" style="width: auto; margin-top: 4px;" required>
+                        <span>I have read and agree to the <a href="terms.html" style="color: #00a1d6;">Terms of Service</a> and <a href="privacy.html" style="color: #00a1d6;">Privacy Policy</a></span>
+                    </label>
+                </div>
+                <button type="submit" class="auth-btn">Sign up</button>
+            </form>
+            <div class="auth-footer">
+                Already have an account? <a href="login.html">Sign in</a>
+            </div>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+    <script>
+        (function() {
+            var form = document.querySelector('.auth-card form');
+            var phone = form.querySelector('input[type="tel"]');
+            form.querySelector('.code-btn').addEventListener('click', function() {
+                if (!/^\+?\d{7,15}$/.test(phone.value.trim())) { siteUI.formError(form, 'Please enter a valid phone number'); return; }
+                siteUI.countdown(this, 'Send code');
+                siteUI.toast('Code sent to ' + siteUI.maskPhone(phone.value.trim()));
+            });
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                var btn = form.querySelector('button[type="submit"]');
+                if (!/^\+?\d{7,15}$/.test(phone.value.trim())) { siteUI.formError(form, 'Please enter a valid phone number'); return; }
+                btn.disabled = true;
+                btn.textContent = 'Signing up…';
+                setTimeout(function() {
+                    btn.disabled = false;
+                    btn.textContent = 'Sign up';
+                    var el = siteUI.formError(form, '');
+                    el.innerHTML = 'This phone number is already registered. <a href="login.html" style="color: #00a1d6;">Sign in</a> instead, or use "Forgot password?" to recover your account.';
+                }, 1000);
+            });
+        })();
+    </script>
+</body>
+</html>

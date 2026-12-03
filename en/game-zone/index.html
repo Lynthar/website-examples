@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GameZone - Discover great games. A huge catalog of official titles, big discounts and secure checkout.">
+    <meta name="keywords" content="game store,buy games,game deals,PC games,console games">
+    <meta name="author" content="GameZone">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <title>GameZone - Discover Great Games</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-left">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🎮</span>
+                    <span class="logo-text">GameZone</span>
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Store</a></li>
+                    <li><a href="pages/library.html">Library</a></li>
+                    <li><a href="pages/community.html">Community</a></li>
+                    <li><a href="pages/about.html#news">News</a></li>
+                    <li><a href="pages/help.html">Support</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Search games...">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <a href="pages/cart.html" class="cart-btn">
+                    🛒 <span class="cart-count">3</span>
+                </a>
+                <a href="pages/login.html" class="user-btn">Sign In</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Carousel -->
+        <section class="hero-carousel">
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <div class="slide-bg" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);"></div>
+                    <div class="slide-content">
+                        <div class="slide-info">
+                            <span class="game-tag">New Release</span>
+                            <h1>Cyberpunk 2088</h1>
+                            <p>Fight your way through a neon-soaked city of the future in a heart-pounding open-world RPG with more than 200 hours of content.</p>
+                            <div class="slide-meta">
+                                <span class="rating">⭐ 9.2</span>
+                                <span class="tags">Open World · RPG · Sci-Fi</span>
+                            </div>
+                            <div class="slide-actions">
+                                <a href="#" class="btn btn-primary">Buy Now $59.99</a>
+                                <a href="#" class="btn btn-outline">+ Wishlist</a>
+                            </div>
+                        </div>
+                        <div class="slide-image">
+                            <div class="game-cover">
+                                <div class="cover-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-dot active"></button>
+                <button class="carousel-dot"></button>
+                <button class="carousel-dot"></button>
+                <button class="carousel-dot"></button>
+            </div>
+        </section>
+
+        <!-- Special Offers -->
+        <section class="special-offers">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🔥 Flash Sale</h2>
+                    <div class="countdown">
+                        <span>Ends in</span>
+                        <div class="time-box">23</div>:
+                        <div class="time-box">45</div>:
+                        <div class="time-box">12</div>
+                    </div>
+                </div>
+                <div class="offers-grid">
+                    <div class="offer-card large">
+                        <div class="offer-badge">-70%</div>
+                        <div class="offer-image" data-title="DIABLO IV" style="background: linear-gradient(45deg, #ff6b6b, #feca57);"></div>
+                        <div class="offer-info">
+                            <h3>Diablo IV</h3>
+                            <div class="offer-price">
+                                <span class="original">$69.99</span>
+                                <span class="current">$20.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offer-card">
+                        <div class="offer-badge">-50%</div>
+                        <div class="offer-image" data-title="ELDEN RING" style="background: linear-gradient(45deg, #667eea, #764ba2);"></div>
+                        <div class="offer-info">
+                            <h3>Elden Ring</h3>
+                            <div class="offer-price">
+                                <span class="original">$59.99</span>
+                                <span class="current">$29.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offer-card">
+                        <div class="offer-badge">-60%</div>
+                        <div class="offer-image" data-title="RED DEAD 2" style="background: linear-gradient(45deg, #11998e, #38ef7d);"></div>
+                        <div class="offer-info">
+                            <h3>Red Dead Redemption 2</h3>
+                            <div class="offer-price">
+                                <span class="original">$59.99</span>
+                                <span class="current">$23.99</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offer-card">
+                        <div class="offer-badge">-45%</div>
+                        <div class="offer-image" data-title="BALDUR'S GATE 3" style="background: linear-gradient(45deg, #fc4a1a, #f7b733);"></div>
+                        <div class="offer-info">
+                            <h3>Baldur's Gate 3</h3>
+                            <div class="offer-price">
+                                <span class="original">$59.99</span>
+                                <span class="current">$32.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Releases -->
+        <section class="new-releases" id="new">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🆕 New Releases</h2>
+                    <a href="#" class="see-all">View all →</a>
+                </div>
+                <div class="games-grid">
+                    <div class="game-card">
+                        <div class="game-image" data-title="STAR CITIZEN" style="background: linear-gradient(45deg, #0f0c29, #302b63, #24243e);"></div>
+                        <div class="game-info">
+                            <h3>Star Citizen</h3>
+                            <div class="game-meta">
+                                <span class="game-rating">⭐ 8.8</span>
+                                <span class="game-platform">PC</span>
+                            </div>
+                            <div class="game-price">$49.99</div>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image" data-title="FINAL FANTASY XVII" style="background: linear-gradient(45deg, #834d9b, #d04ed6);"></div>
+                        <div class="game-info">
+                            <h3>Final Fantasy XVII</h3>
+                            <div class="game-meta">
+                                <span class="game-rating">⭐ 9.0</span>
+                                <span class="game-platform">PC · PS5</span>
+                            </div>
+                            <div class="game-price">$69.99</div>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image" data-title="GOD OF WAR" style="background: linear-gradient(45deg, #1e3c72, #2a5298);"></div>
+                        <div class="game-info">
+                            <h3>God of War Ragnarök</h3>
+                            <div class="game-meta">
+                                <span class="game-rating">⭐ 9.5</span>
+                                <span class="game-platform">PC · PS5</span>
+                            </div>
+                            <div class="game-price">$69.99</div>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image" data-title="RESIDENT EVIL IX" style="background: linear-gradient(45deg, #403A3E, #BE5869);"></div>
+                        <div class="game-info">
+                            <h3>Resident Evil IX</h3>
+                            <div class="game-meta">
+                                <span class="game-rating">⭐ 8.7</span>
+                                <span class="game-platform">PC · PS5 · Xbox</span>
+                            </div>
+                            <div class="game-price">$59.99</div>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-image" data-title="ZELDA: NEW ERA" style="background: linear-gradient(45deg, #134E5E, #71B280);"></div>
+                        <div class="game-info">
+                            <h3>Zelda: New Era</h3>
+                            <div class="game-meta">
+                                <span class="game-rating">⭐ 9.8</span>
+                                <span class="game-platform">Switch</span>
+                            </div>
+                            <div class="game-price">$69.99</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎯 Browse by Genre</h2>
+                </div>
+                <div class="category-grid">
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #667eea, #764ba2);">
+                        <span class="category-icon">⚔️</span>
+                        <span class="category-name">Action</span>
+                        <span class="category-count">1,234 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <span class="category-icon">🏎️</span>
+                        <span class="category-name">Racing</span>
+                        <span class="category-count">456 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <span class="category-icon">🎯</span>
+                        <span class="category-name">Shooters</span>
+                        <span class="category-count">892 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #43e97b, #38f9d7);">
+                        <span class="category-icon">🧙</span>
+                        <span class="category-name">RPG</span>
+                        <span class="category-count">1,567 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #fa709a, #fee140);">
+                        <span class="category-icon">🧩</span>
+                        <span class="category-name">Strategy</span>
+                        <span class="category-count">678 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <span class="category-icon">🎭</span>
+                        <span class="category-name">Simulation</span>
+                        <span class="category-count">543 games</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Sellers -->
+        <section class="top-sellers">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🏆 Top Sellers</h2>
+                    <div class="tab-buttons">
+                        <button class="tab-btn active">This Week</button>
+                        <button class="tab-btn">This Month</button>
+                        <button class="tab-btn">This Year</button>
+                    </div>
+                </div>
+                <div class="sellers-list">
+                    <div class="seller-item">
+                        <span class="rank rank-1">1</span>
+                        <div class="seller-image" style="background: linear-gradient(45deg, #1a1a2e, #16213e);"></div>
+                        <div class="seller-info">
+                            <h4>Cyberpunk 2088</h4>
+                            <span class="seller-tags">Open World · RPG</span>
+                        </div>
+                        <div class="seller-price">$59.99</div>
+                    </div>
+                    <div class="seller-item">
+                        <span class="rank rank-2">2</span>
+                        <div class="seller-image" style="background: linear-gradient(45deg, #667eea, #764ba2);"></div>
+                        <div class="seller-info">
+                            <h4>Elden Ring</h4>
+                            <span class="seller-tags">Action · Soulslike</span>
+                        </div>
+                        <div class="seller-price">$59.99</div>
+                    </div>
+                    <div class="seller-item">
+                        <span class="rank rank-3">3</span>
+                        <div class="seller-image" style="background: linear-gradient(45deg, #11998e, #38ef7d);"></div>
+                        <div class="seller-info">
+                            <h4>Baldur's Gate 3</h4>
+                            <span class="seller-tags">RPG · Turn-Based</span>
+                        </div>
+                        <div class="seller-price">$59.99</div>
+                    </div>
+                    <div class="seller-item">
+                        <span class="rank">4</span>
+                        <div class="seller-image" style="background: linear-gradient(45deg, #fc4a1a, #f7b733);"></div>
+                        <div class="seller-info">
+                            <h4>Diablo IV</h4>
+                            <span class="seller-tags">Action RPG · Dark Fantasy</span>
+                        </div>
+                        <div class="seller-price">$69.99</div>
+                    </div>
+                    <div class="seller-item">
+                        <span class="rank">5</span>
+                        <div class="seller-image" style="background: linear-gradient(45deg, #834d9b, #d04ed6);"></div>
+                        <div class="seller-info">
+                            <h4>Star Citizen</h4>
+                            <span class="seller-tags">Space · Simulation</span>
+                        </div>
+                        <div class="seller-price">$49.99</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Games -->
+        <section class="free-games">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎁 Free Games</h2>
+                    <a href="#" class="see-all">View all →</a>
+                </div>
+                <div class="free-games-grid">
+                    <div class="free-game-card">
+                        <div class="free-badge">Limited Time</div>
+                        <div class="free-game-image" style="background: linear-gradient(45deg, #00b09b, #96c93d);"></div>
+                        <div class="free-game-info">
+                            <h3>Fortnite</h3>
+                            <p>Battle Royale · Building</p>
+                            <div class="free-game-action">
+                                <span class="old-price">Free to keep</span>
+                                <a href="#" class="btn btn-primary btn-sm">Claim Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="free-game-card">
+                        <div class="free-badge">Free This Week</div>
+                        <div class="free-game-image" style="background: linear-gradient(45deg, #ee0979, #ff6a00);"></div>
+                        <div class="free-game-info">
+                            <h3>Genshin Impact</h3>
+                            <p>Open World · Anime</p>
+                            <div class="free-game-action">
+                                <span class="old-price">Free to play</span>
+                                <a href="#" class="btn btn-primary btn-sm">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="free-game-card">
+                        <div class="free-badge">Always Free</div>
+                        <div class="free-game-image" style="background: linear-gradient(45deg, #8E2DE2, #4A00E0);"></div>
+                        <div class="free-game-info">
+                            <h3>Apex Legends</h3>
+                            <p>Shooter · Battle Royale</p>
+                            <div class="free-game-action">
+                                <span class="old-price">Free to play</span>
+                                <a href="#" class="btn btn-primary btn-sm">Download</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🎮</span>
+                        <span class="logo-text">GameZone</span>
+                    </a>
+                    <p>Discover great games and play without limits.</p>
+                    <div class="social-links">
+                        <a href="#">X</a>
+                        <a href="#">YouTube</a>
+                        <a href="#">Twitch</a>
+                        <a href="#">Discord</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Store</h4>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#new">Discover</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">Points Shop</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Community</h4>
+                    <a href="pages/community.html">Discussions</a>
+                    <a href="pages/community.html">Workshop</a>
+                    <a href="pages/community.html">Streams</a>
+                    <a href="pages/community.html">Events</a>
+                </div>
+                <div class="footer-links">
+                    <h4>About</h4>
+                    <a href="pages/about.html">About Us</a>
+                    <a href="pages/about.html#careers">Careers</a>
+                    <a href="pages/about.html#news">Newsroom</a>
+                    <a href="pages/about.html#contact">Contact Us</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="pages/help.html">Help Center</a>
+                    <a href="pages/terms.html">Refund Policy</a>
+                    <a href="pages/privacy.html">Privacy Policy</a>
+                    <a href="pages/terms.html">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GameZone. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>We accept:</span>
+                    <span>Visa</span>
+                    <span>PayPal</span>
+                    <span>Apple Pay</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

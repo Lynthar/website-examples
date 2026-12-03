@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AIForge - one API for GPT, Claude, Gemini and other leading AI models, plus open-model downloads and a developer community">
+    <meta name="keywords" content="AI platform,LLM,ChatGPT,Claude,Gemini,API,model downloads,AI aggregator">
+    <meta name="author" content="AIForge Team">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="AIForge - One API for Every Leading AI Model">
+    <meta property="og:description" content="Access the world's leading AI models through a single API. Built for developers.">
+    <meta property="og:type" content="website">
+    <title>AIForge - AI Model Platform | One API for Every Leading LLM</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">AIForge</span>
+            </a>
+            <div class="nav-links">
+                <a href="#models">Models</a>
+                <a href="pages/marketplace.html">Marketplace</a>
+                <a href="#downloads">Downloads</a>
+                <a href="#community">Community</a>
+                <a href="#pricing">Pricing</a>
+                <a href="pages/help.html">Docs</a>
+            </div>
+            <div class="nav-actions">
+                <a href="pages/login.html" class="btn-ghost">Log in</a>
+                <a href="pages/register.html" class="btn-primary">Start for free</a>
+            </div>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Chat Interface Preview -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">🚀 20+ models, including GPT-4o, Claude 3.5 and Gemini Pro</div>
+                <h1>One API for every major AI model</h1>
+                <p class="hero-desc">Call models from OpenAI, Anthropic, Google, Meta and more through one interface. Pay only for what you use, and skip signing up with every provider.</p>
+                <div class="hero-actions">
+                    <a href="pages/register.html" class="btn-primary btn-lg">
+                        Try it free
+                        <span class="btn-badge">$5 free credit</span>
+                    </a>
+                    <a href="pages/help.html" class="btn-outline btn-lg">Read the docs</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">128,000+</span>
+                        <span class="stat-label">Developers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">520M</span>
+                        <span class="stat-label">API calls/month</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-demo">
+                <div class="chat-window">
+                    <div class="chat-header">
+                        <div class="model-selector">
+                            <select id="modelSelect">
+                                <option value="gpt-4o">GPT-4o</option>
+                                <option value="claude-3.5-sonnet">Claude 3.5 Sonnet</option>
+                                <option value="gemini-pro">Gemini Pro</option>
+                                <option value="llama-3.1-70b">Llama 3.1 70B</option>
+                                <option value="qwen-72b">Qwen 72B</option>
+                            </select>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="icon-btn" title="Clear chat">🗑️</button>
+                            <button class="icon-btn" title="Export">📤</button>
+                        </div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message user">
+                            <div class="message-content">Write a quicksort algorithm in Python</div>
+                        </div>
+                        <div class="message assistant">
+                            <div class="message-avatar">🤖</div>
+                            <div class="message-content">
+                                <p>Here's a quicksort implementation in Python:</p>
+                                <pre><code>def quicksort(arr):
+    if len(arr) <= 1:
+        return arr
+    pivot = arr[len(arr) // 2]
+    left = [x for x in arr if x < pivot]
+    middle = [x for x in arr if x == pivot]
+    right = [x for x in arr if x > pivot]
+    return quicksort(left) + middle + quicksort(right)</code></pre>
+                                <p>Time complexity: O(n log n) on average, O(n²) in the worst case</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Type a message... (log in to chat)">
+                        <button class="send-btn">Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Supported Models -->
+    <section class="models-section" id="models">
+        <div class="container">
+            <div class="section-header">
+                <h2>Supported models</h2>
+                <p>One interface to the world's top AI models</p>
+            </div>
+            <div class="models-grid">
+                <div class="model-card" data-provider="openai">
+                    <div class="model-logo">
+                        <span class="provider-icon openai">◐</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>GPT-4o</h3>
+                        <span class="provider-name">OpenAI</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag">Multimodal</span>
+                        <span class="model-price">$2.5/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="anthropic">
+                    <div class="model-logo">
+                        <span class="provider-icon anthropic">⬡</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Claude 3.5 Sonnet</h3>
+                        <span class="provider-name">Anthropic</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag hot">Popular</span>
+                        <span class="model-price">$3/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="google">
+                    <div class="model-logo">
+                        <span class="provider-icon google">◆</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Gemini 1.5 Pro</h3>
+                        <span class="provider-name">Google</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag">Long context</span>
+                        <span class="model-price">$1.25/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="meta">
+                    <div class="model-logo">
+                        <span class="provider-icon meta">∞</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Llama 3.1 405B</h3>
+                        <span class="provider-name">Meta</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag">Open source</span>
+                        <span class="model-price">$0.8/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="alibaba">
+                    <div class="model-logo">
+                        <span class="provider-icon alibaba">Q</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Qwen Max</h3>
+                        <span class="provider-name">Alibaba Cloud</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag">Multilingual</span>
+                        <span class="model-price">$1.6/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="deepseek">
+                    <div class="model-logo">
+                        <span class="provider-icon deepseek">DS</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>DeepSeek V3</h3>
+                        <span class="provider-name">DeepSeek</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag new">New</span>
+                        <span class="model-price">$0.27/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card" data-provider="mistral">
+                    <div class="model-logo">
+                        <span class="provider-icon mistral">M</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>Mistral Large</h3>
+                        <span class="provider-name">Mistral AI</span>
+                    </div>
+                    <div class="model-meta">
+                        <span class="model-tag">EU-based</span>
+                        <span class="model-price">$2/1M tokens</span>
+                    </div>
+                </div>
+                <div class="model-card more-models">
+                    <div class="model-logo">
+                        <span class="provider-icon more">+15</span>
+                    </div>
+                    <div class="model-info">
+                        <h3>More models</h3>
+                        <span class="provider-name">More on the way</span>
+                    </div>
+                    <a href="pages/marketplace.html" class="model-link">View all →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Example -->
+    <section class="code-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>A simple, familiar API</h2>
+                <p>Works with the OpenAI SDK. Switch models by changing a single line.</p>
+            </div>
+            <div class="code-demo">
+                <div class="code-tabs">
+                    <button class="code-tab active" data-lang="python">Python</button>
+                    <button class="code-tab" data-lang="javascript">JavaScript</button>
+                    <button class="code-tab" data-lang="curl">cURL</button>
+                </div>
+                <div class="code-content">
+                    <pre class="code-block" data-lang="python"><code><span class="keyword">from</span> openai <span class="keyword">import</span> OpenAI
+
+client = OpenAI(
+    api_key=<span class="string">"your-api-key"</span>,
+    base_url=<span class="string">"https://api.aiforge.com/v1"</span>
+)
+
+response = client.chat.completions.create(
+    model=<span class="string">"claude-3.5-sonnet"</span>,  <span class="comment"># switch models any time</span>
+    messages=[
+        {<span class="string">"role"</span>: <span class="string">"user"</span>, <span class="string">"content"</span>: <span class="string">"Hello!"</span>}
+    ]
+)
+
+<span class="keyword">print</span>(response.choices[<span class="number">0</span>].message.content)</code></pre>
+                    <pre class="code-block" data-lang="javascript" style="display:none"><code><span class="keyword">import</span> OpenAI <span class="keyword">from</span> <span class="string">'openai'</span>;
+
+<span class="keyword">const</span> client = <span class="keyword">new</span> OpenAI({
+    apiKey: <span class="string">'your-api-key'</span>,
+    baseURL: <span class="string">'https://api.aiforge.com/v1'</span>
+});
+
+<span class="keyword">const</span> response = <span class="keyword">await</span> client.chat.completions.create({
+    model: <span class="string">'gpt-4o'</span>,
+    messages: [
+        { role: <span class="string">'user'</span>, content: <span class="string">'Hello!'</span> }
+    ]
+});
+
+console.log(response.choices[<span class="number">0</span>].message.content);</code></pre>
+                    <pre class="code-block" data-lang="curl" style="display:none"><code>curl https://api.aiforge.com/v1/chat/completions \
+  -H <span class="string">"Authorization: Bearer your-api-key"</span> \
+  -H <span class="string">"Content-Type: application/json"</span> \
+  -d <span class="string">'{
+    "model": "gemini-1.5-pro",
+    "messages": [
+      {"role": "user", "content": "Hello!"}
+    ]
+  }'</span></code></pre>
+                </div>
+                <button class="copy-btn">📋 Copy code</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Downloads -->
+    <section class="downloads-section" id="downloads">
+        <div class="container">
+            <div class="section-header">
+                <h2>Open-source model downloads</h2>
+                <p>Fast regional mirrors for popular open models, Hugging Face compatible</p>
+            </div>
+            <div class="downloads-grid">
+                <div class="download-card">
+                    <div class="download-header">
+                        <span class="download-icon">🦙</span>
+                        <div class="download-title">
+                            <h3>Llama 3.1 8B Instruct</h3>
+                            <span class="download-size">16.1 GB</span>
+                        </div>
+                    </div>
+                    <div class="download-meta">
+                        <span class="meta-item">👥 12.8k downloads</span>
+                        <span class="meta-item">⭐ 4.9</span>
+                        <span class="meta-item">📅 2024-07</span>
+                    </div>
+                    <div class="download-tags">
+                        <span class="tag">Chat</span>
+                        <span class="tag">Instruction following</span>
+                        <span class="tag">Multilingual</span>
+                    </div>
+                    <div class="download-actions">
+                        <a href="#" class="btn-download">Download</a>
+                        <a href="#" class="btn-secondary">Details</a>
+                    </div>
+                </div>
+                <div class="download-card">
+                    <div class="download-header">
+                        <span class="download-icon">🔮</span>
+                        <div class="download-title">
+                            <h3>Qwen2.5 14B Chat</h3>
+                            <span class="download-size">28.3 GB</span>
+                        </div>
+                    </div>
+                    <div class="download-meta">
+                        <span class="meta-item">👥 8.5k downloads</span>
+                        <span class="meta-item">⭐ 4.8</span>
+                        <span class="meta-item">📅 2024-09</span>
+                    </div>
+                    <div class="download-tags">
+                        <span class="tag">Multilingual</span>
+                        <span class="tag">Code</span>
+                        <span class="tag">Math</span>
+                    </div>
+                    <div class="download-actions">
+                        <a href="#" class="btn-download">Download</a>
+                        <a href="#" class="btn-secondary">Details</a>
+                    </div>
+                </div>
+                <div class="download-card">
+                    <div class="download-header">
+                        <span class="download-icon">🌊</span>
+                        <div class="download-title">
+                            <h3>DeepSeek Coder V2</h3>
+                            <span class="download-size">32.5 GB</span>
+                        </div>
+                    </div>
+                    <div class="download-meta">
+                        <span class="meta-item">👥 6.2k downloads</span>
+                        <span class="meta-item">⭐ 4.9</span>
+                        <span class="meta-item">📅 2024-06</span>
+                    </div>
+                    <div class="download-tags">
+                        <span class="tag">Code generation</span>
+                        <span class="tag">Completion</span>
+                        <span class="tag">236B MoE</span>
+                    </div>
+                    <div class="download-actions">
+                        <a href="#" class="btn-download">Download</a>
+                        <a href="#" class="btn-secondary">Details</a>
+                    </div>
+                </div>
+                <div class="download-card">
+                    <div class="download-header">
+                        <span class="download-icon">🎨</span>
+                        <div class="download-title">
+                            <h3>Stable Diffusion XL</h3>
+                            <span class="download-size">6.9 GB</span>
+                        </div>
+                    </div>
+                    <div class="download-meta">
+                        <span class="meta-item">👥 25.1k downloads</span>
+                        <span class="meta-item">⭐ 4.7</span>
+                        <span class="meta-item">📅 2024-04</span>
+                    </div>
+                    <div class="download-tags">
+                        <span class="tag">Image generation</span>
+                        <span class="tag">1024x1024</span>
+                    </div>
+                    <div class="download-actions">
+                        <a href="#" class="btn-download">Download</a>
+                        <a href="#" class="btn-secondary">Details</a>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn-outline">More models →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community-section" id="community">
+        <div class="container">
+            <div class="section-header">
+                <h2>Developer community</h2>
+                <p>Share prompts, workflows and best practices</p>
+            </div>
+            <div class="community-grid">
+                <div class="community-card featured">
+                    <div class="card-header">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%234f46e5' width='40' height='40' rx='20'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' fill='white' font-size='18'%3EE%3C/text%3E%3C/svg%3E" alt="avatar" class="avatar">
+                        <div class="author-info">
+                            <span class="author-name">Ethan Brooks</span>
+                            <span class="author-title">AI Engineer</span>
+                        </div>
+                        <span class="card-badge">Featured</span>
+                    </div>
+                    <h3>Prompt engineering for multi-model workflows</h3>
+                    <p>How I get GPT-4 and Claude to work together on complex tasks, with the full workflow and code samples...</p>
+                    <div class="card-stats">
+                        <span>👍 342</span>
+                        <span>💬 56</span>
+                        <span>⭐ 128</span>
+                    </div>
+                </div>
+                <div class="community-card">
+                    <div class="card-header">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%2310b981' width='40' height='40' rx='20'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' fill='white' font-size='18'%3EL%3C/text%3E%3C/svg%3E" alt="avatar" class="avatar">
+                        <div class="author-info">
+                            <span class="author-name">Lily Morgan</span>
+                            <span class="author-title">Product Manager</span>
+                        </div>
+                    </div>
+                    <h3>Tips for writing long documents with Claude 3.5</h3>
+                    <p>Prompt tweaks for technical docs and product specs...</p>
+                    <div class="card-stats">
+                        <span>👍 189</span>
+                        <span>💬 23</span>
+                    </div>
+                </div>
+                <div class="community-card">
+                    <div class="card-header">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23f59e0b' width='40' height='40' rx='20'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' fill='white' font-size='18'%3EB%3C/text%3E%3C/svg%3E" alt="avatar" class="avatar">
+                        <div class="author-info">
+                            <span class="author-name">Ben Walker</span>
+                            <span class="author-title">Full-Stack Developer</span>
+                        </div>
+                    </div>
+                    <h3>The complete guide to running Llama 3.1 locally</h3>
+                    <p>From download to inference tuning, a step-by-step walkthrough...</p>
+                    <div class="card-stats">
+                        <span>👍 567</span>
+                        <span>💬 89</span>
+                    </div>
+                </div>
+                <div class="community-card">
+                    <div class="card-header">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23ec4899' width='40' height='40' rx='20'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' fill='white' font-size='18'%3EC%3C/text%3E%3C/svg%3E" alt="avatar" class="avatar">
+                        <div class="author-info">
+                            <span class="author-name">Claire Adams</span>
+                            <span class="author-title">Researcher</span>
+                        </div>
+                    </div>
+                    <h3>Best practices for retrieval-augmented generation</h3>
+                    <p>Build a knowledge-base Q&amp;A system on top of a vector database...</p>
+                    <div class="card-stats">
+                        <span>👍 423</span>
+                        <span>💬 67</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn-primary">Join community</a>
+                <a href="#" class="btn-outline">Browse more</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, flexible pricing</h2>
+                <p>Pay as you go. You only pay for what you use.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Free</h3>
+                        <div class="pricing-value">
+                            <span class="price">$0</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ $5 free credit</li>
+                        <li>✓ Access to base models</li>
+                        <li>✓ 10 requests per minute</li>
+                        <li>✓ Community support</li>
+                        <li class="disabled">✗ Premium models</li>
+                        <li class="disabled">✗ Priority queue</li>
+                    </ul>
+                    <a href="pages/register.html" class="btn-outline btn-block">Sign up free</a>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="pricing-value">
+                            <span class="price">$19</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ $40 in credit every month</li>
+                        <li>✓ Every model, no restrictions</li>
+                        <li>✓ 100 requests per minute</li>
+                        <li>✓ Priority queue</li>
+                        <li>✓ Ticket support</li>
+                        <li>✓ API usage analytics</li>
+                    </ul>
+                    <a href="pages/register.html" class="btn-primary btn-block">Get started</a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="pricing-value">
+                            <span class="price">Custom</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Volume discounts</li>
+                        <li>✓ Private deployment</li>
+                        <li>✓ Unlimited requests</li>
+                        <li>✓ Guaranteed SLA</li>
+                        <li>✓ Dedicated account manager</li>
+                        <li>✓ Custom development</li>
+                    </ul>
+                    <a href="pages/about.html#contact" class="btn-outline btn-block">Contact sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why AIForge</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🔌</div>
+                    <h3>One unified API</h3>
+                    <p>Compatible with the OpenAI SDK, so there's nothing new to learn. Switching models is a one-line change.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>Pay as you go</h3>
+                    <p>Pay for what you use. No subscription fees, no minimum spend.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Built for uptime</h3>
+                    <p>Load balancing across multiple nodes, backed by a 99.9% uptime SLA</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Secure and compliant</h3>
+                    <p>Data is encrypted in transit, and we never store your conversations</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📊</div>
+                    <h3>Usage monitoring</h3>
+                    <p>Track API calls and a full cost breakdown in real time</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌏</div>
+                    <h3>Low latency worldwide</h3>
+                    <p>Direct connections through regional nodes keep latency under 100 ms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Start building with AIForge today</h2>
+            <p>Get $5 in free credit when you sign up. No credit card required.</p>
+            <a href="pages/register.html" class="btn-primary btn-lg">Sign up free</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🤖</span>
+                        <span class="logo-text">AIForge</span>
+                    </a>
+                    <p>Every leading AI model in one place.<br>AI development, made simple.</p>
+                    <div class="social-links">
+                        <a href="#" title="GitHub">📦</a>
+                        <a href="#" title="Discord">💬</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="LinkedIn">📱</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <a href="#models">Models</a>
+                    <a href="pages/marketplace.html">Marketplace</a>
+                    <a href="#downloads">Downloads</a>
+                    <a href="#pricing">Pricing</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Developers</h4>
+                    <a href="pages/help.html">API docs</a>
+                    <a href="pages/help.html">SDKs</a>
+                    <a href="pages/help.html">Status</a>
+                    <a href="pages/help.html">Changelog</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="pages/about.html">About us</a>
+                    <a href="pages/about.html#careers">Careers</a>
+                    <a href="pages/about.html#contact">Contact us</a>
+                    <a href="pages/about.html#contact">Partners</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <a href="pages/privacy.html">Privacy policy</a>
+                    <a href="pages/terms.html">Terms of service</a>
+                    <a href="pages/terms.html">Acceptable use</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AIForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

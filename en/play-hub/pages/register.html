@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PlayHub</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .auth-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 20px; }
+        .auth-card { background: white; padding: 50px; border-radius: 24px; width: 100%; max-width: 420px; box-shadow: 0 20px 60px rgba(0,0,0,0.2); }
+        .auth-logo { text-align: center; margin-bottom: 30px; }
+        .auth-logo .icon { font-size: 3rem; margin-bottom: 10px; }
+        .auth-logo .text { font-size: 1.75rem; font-weight: 800; color: #6c5ce7; }
+        .auth-title { text-align: center; margin-bottom: 30px; }
+        .auth-title h1 { font-size: 1.5rem; color: #2d3436; margin-bottom: 8px; }
+        .auth-title p { color: #636e72; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; color: #2d3436; }
+        .form-group input { width: 100%; padding: 14px 18px; border: 2px solid #dfe6e9; border-radius: 12px; font-size: 1rem; transition: all 0.3s; }
+        .form-group input:focus { outline: none; border-color: #6c5ce7; }
+        .auth-btn { width: 100%; padding: 16px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none; border-radius: 12px; color: white; font-size: 1rem; font-weight: 700; cursor: pointer; transition: all 0.3s; }
+        .auth-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4); }
+        .auth-footer { text-align: center; margin-top: 30px; color: #636e72; }
+        .auth-footer a { color: #6c5ce7; text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="auth-page">
+        <div class="auth-card">
+            <div class="auth-logo">
+                <div class="icon">🕹️</div>
+                <div class="text">PlayHub</div>
+            </div>
+            <div class="auth-title">
+                <h1>Join PlayHub</h1>
+                <p>Sign up to save your game progress</p>
+            </div>
+            <form>
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" placeholder="Pick a cool username" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Enter your email address" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="At least 6 characters" required>
+                </div>
+                <div class="form-group">
+                    <label>Verification code</label>
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                        <input type="text" class="captcha-input" placeholder="Enter the code" maxlength="4" required style="flex: 1; min-width: 0;">
+                        <canvas class="captcha-canvas" width="120" height="44" style="border-radius: 8px; cursor: pointer; flex-shrink: 0; background: #f1f2f6;" title="Can't read it? Click for a new one"></canvas>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; color: #636e72; font-size: 0.9rem;">
+                        <input type="checkbox" style="width: auto; margin-top: 4px;" required>
+                        <span>I agree to the <a href="terms.html" style="color: #6c5ce7;">Terms of Service</a> and <a href="privacy.html" style="color: #6c5ce7;">Privacy Policy</a></span>
+                    </label>
+                </div>
+                <button type="submit" class="auth-btn">Create account</button>
+            </form>
+            <div class="auth-footer">
+                Already have an account? <a href="login.html">Sign in</a>
+            </div>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+    <script>
+        (function() {
+            var form = document.querySelector('.auth-card form');
+            var canvas = form.querySelector('.captcha-canvas');
+            var input = form.querySelector('.captcha-input');
+            var attempts = 0;
+            function draw() {
+                var ctx = canvas.getContext('2d');
+                var chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.fillStyle = '#f1f2f6';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                for (var i = 0; i < 5; i++) {
+                    ctx.strokeStyle = 'hsl(' + Math.floor(Math.random() * 360) + ',60%,70%)';
+                    ctx.beginPath();
+                    ctx.moveTo(Math.random() * canvas.width, Math.random() * canvas.height);
+                    ctx.lineTo(Math.random() * canvas.width, Math.random() * canvas.height);
+                    ctx.stroke();
+                }
+                for (var j = 0; j < 4; j++) {
+                    ctx.save();
+                    ctx.font = 'bold 24px Arial';
+                    ctx.fillStyle = 'hsl(' + Math.floor(Math.random() * 360) + ',55%,40%)';
+                    ctx.translate(18 + j * 26, 30);
+                    ctx.rotate((Math.random() - 0.5) * 0.6);
+                    ctx.fillText(chars.charAt(Math.floor(Math.random() * chars.length)), 0, 0);
+                    ctx.restore();
+                }
+            }
+            draw();
+            canvas.addEventListener('click', function() { draw(); input.value = ''; });
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                var btn = form.querySelector('button[type="submit"]');
+                var pw = form.querySelector('input[type="password"]');
+                if (pw.value.length < 6) { siteUI.formError(form, 'Password must be at least 6 characters.'); return; }
+                if (input.value.trim().length !== 4) { siteUI.formError(form, 'Enter the 4-character code.'); return; }
+                attempts++;
+                btn.disabled = true;
+                btn.textContent = 'Creating account…';
+                setTimeout(function() {
+                    btn.disabled = false;
+                    btn.textContent = 'Create account';
+                    draw();
+                    input.value = '';
+                    if (attempts === 1) { siteUI.formError(form, 'That code is incorrect. Please try again.'); return; }
+                    if (attempts === 2) { siteUI.formError(form, 'That username is taken. Try another one.'); return; }
+                    siteUI.formError(form, 'We\'re seeing a lot of sign-ups right now. Please try again later.');
+                    btn.disabled = true;
+                    var n = 60;
+                    btn.textContent = 'Try again in ' + n + 's';
+                    var id = setInterval(function() {
+                        n--;
+                        if (n <= 0) { clearInterval(id); btn.disabled = false; btn.textContent = 'Create account'; attempts = 0; }
+                        else btn.textContent = 'Try again in ' + n + 's';
+                    }, 1000);
+                }, 1000);
+            });
+        })();
+    </script>
+</body>
+</html>

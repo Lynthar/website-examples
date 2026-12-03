@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create an AIForge account and get $5 in free credit to use the world's leading AI models">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Sign Up Free - AIForge</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --secondary: #10b981;
+            --bg-dark: #0f172a;
+            --bg-darker: #020617;
+            --bg-card: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border-color: #334155;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-darker);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .auth-container {
+            width: 100%;
+            max-width: 480px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+        }
+        .auth-logo {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+        .auth-logo a {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .auth-logo span:last-child {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .welcome-bonus {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.15), rgba(16, 185, 129, 0.05));
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 28px;
+            text-align: center;
+        }
+        .welcome-bonus .emoji {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+        .welcome-bonus .title {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+        .welcome-bonus .desc {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+        .auth-title {
+            text-align: center;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 28px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 13px 16px;
+            background: var(--bg-darker);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+        }
+        .form-group input::placeholder {
+            color: var(--text-muted);
+        }
+        .password-hint {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 6px;
+        }
+        .password-strength {
+            height: 4px;
+            background: var(--bg-darker);
+            border-radius: 2px;
+            margin-top: 8px;
+            overflow: hidden;
+        }
+        .password-strength-bar {
+            height: 100%;
+            width: 0;
+            transition: all 0.3s ease;
+        }
+        .agree-terms {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin: 20px 0 24px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+        .agree-terms input {
+            width: 16px;
+            height: 16px;
+            margin-top: 2px;
+            accent-color: var(--primary);
+        }
+        .agree-terms a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .agree-terms a:hover {
+            text-decoration: underline;
+        }
+        .auth-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .auth-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(99, 102, 241, 0.4);
+        }
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            margin: 24px 0;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+        .auth-divider::before,
+        .auth-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--border-color);
+        }
+        .auth-divider span {
+            padding: 0 16px;
+        }
+        .social-login {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            background: var(--bg-darker);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+        }
+        .social-btn:hover {
+            border-color: var(--primary);
+            color: var(--text-primary);
+        }
+        .auth-footer {
+            text-align: center;
+            margin-top: 24px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .auth-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .back-home {
+            text-align: center;
+            margin-top: 16px;
+        }
+        .back-home a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .back-home a:hover {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-logo">
+            <a href="../index.html">
+                <span>🤖</span>
+                <span>AIForge</span>
+            </a>
+        </div>
+
+        <div class="welcome-bonus">
+            <div class="emoji">🎁</div>
+            <div class="title">New user bonus</div>
+            <div class="desc">Get $5 in API credit when you sign up. No credit card required.</div>
+        </div>
+
+        <h1 class="auth-title">Create your account</h1>
+        <p style="color: #94a3b8; font-size: 0.9rem; margin: -8px 0 20px; line-height: 1.6;">Because compute capacity is limited, new accounts are reviewed by hand before activation. Please apply with a work or school email address.</p>
+
+        <form id="registerForm" onsubmit="return false;">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First name</label>
+                    <input type="text" id="firstName" placeholder="First name" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last name</label>
+                    <input type="text" id="lastName" placeholder="Last name" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email address</label>
+                <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="company">Company / organization (optional)</label>
+                <input type="text" id="company" placeholder="Company name">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="At least 8 characters" required>
+                <div class="password-strength">
+                    <div class="password-strength-bar"></div>
+                </div>
+                <div class="password-hint">Use a mix of upper- and lowercase letters, numbers and symbols</div>
+            </div>
+
+            <label class="agree-terms">
+                <input type="checkbox" name="agree" required>
+                <span>I have read and agree to the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>, and I agree to receive product update emails</span>
+            </label>
+
+            <button type="submit" class="auth-btn">Submit application</button>
+        </form>
+        <div class="review-done" style="display: none; background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 12px; padding: 24px; line-height: 1.7;">
+            <strong style="display: block; font-size: 1.05rem; margin-bottom: 6px;">Application submitted</strong>
+            <span style="color: #94a3b8;">Your application number is <strong class="review-no" style="color: #f8fafc;"></strong>. Reviews usually take 1–3 business days. Once you're approved, we'll send an activation email to <span class="review-mail" style="color: #f8fafc;"></span>.</span>
+        </div>
+
+        <div class="auth-divider">
+            <span>or sign up with</span>
+        </div>
+
+        <div class="social-login">
+            <a href="#" data-action="oauth" data-provider="GitHub" class="social-btn">
+                <span>📦</span>
+                <span>GitHub</span>
+            </a>
+            <a href="#" data-action="oauth" data-provider="Google" class="social-btn">
+                <span>🔷</span>
+                <span>Google</span>
+            </a>
+        </div>
+
+        <div class="auth-footer">
+            Already have an account? <a href="login.html">Log in</a>
+        </div>
+
+        <div class="back-home">
+            <a href="../index.html">← Back to home</a>
+        </div>
+    </div>
+
+    <script>
+        // Password strength
+        document.getElementById('password').addEventListener('input', function() {
+            var strength = 0;
+            var val = this.value;
+            if (val.length >= 8) strength += 25;
+            if (/[a-z]/.test(val) && /[A-Z]/.test(val)) strength += 25;
+            if (/\d/.test(val)) strength += 25;
+            if (/[^a-zA-Z0-9]/.test(val)) strength += 25;
+
+            var bar = document.querySelector('.password-strength-bar');
+            bar.style.width = strength + '%';
+            bar.style.background = strength < 50 ? '#ef4444' : strength < 75 ? '#f59e0b' : '#10b981';
+        });
+
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var form = this;
+            var email = document.getElementById('email');
+            var btn = form.querySelector('button[type="submit"]');
+            var free = ['gmail.com','outlook.com','hotmail.com','yahoo.com','icloud.com','live.com','protonmail.com','aol.com','gmx.com','mail.com','msn.com','me.com','zoho.com','yandex.com'];
+            var domain = (email.value.split('@')[1] || '').toLowerCase();
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { siteUI.formError(form, 'Please enter a valid email address'); return; }
+            if (free.indexOf(domain) !== -1) { siteUI.formError(form, 'Personal email addresses are not accepted at the moment. Please use a work or school email.'); return; }
+            if (document.getElementById('password').value.length < 8) { siteUI.formError(form, 'Your password must be at least 8 characters'); return; }
+            btn.disabled = true;
+            btn.textContent = 'Submitting…';
+            setTimeout(function() {
+                form.style.display = 'none';
+                var divider = document.querySelector('.auth-divider'); if (divider) divider.style.display = 'none';
+                var social = document.querySelector('.social-login'); if (social) social.style.display = 'none';
+                var done = document.querySelector('.review-done');
+                done.querySelector('.review-no').textContent = 'AF-' + String(Math.floor(100000 + Math.random() * 900000));
+                done.querySelector('.review-mail').textContent = email.value.trim();
+                done.style.display = 'block';
+            }, 1200);
+        });
+    </script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

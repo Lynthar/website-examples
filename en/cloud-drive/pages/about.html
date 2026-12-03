@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-top: 50px; text-align: center; }
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; gap: 30px; }
+            .about-stats { grid-template-columns: 1fr 1fr; gap: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">Log in</a>
+                <a href="register.html" class="btn btn-primary">Sign up free</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 80px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 3rem; margin-bottom: 20px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">About CloudDrive</h1>
+            <p style="font-size: 1.2rem; color: #718096; max-width: 700px; margin: 0 auto;">We build secure, reliable and easy-to-use cloud storage that makes managing your data simple.</p>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px; background: #f7fafc;">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <h2 style="font-size: 2rem; margin-bottom: 20px; color: #1a202c;">Our mission</h2>
+                    <p style="color: #718096; font-size: 1.1rem; line-height: 1.8; margin-bottom: 20px;">CloudDrive was founded in 2018 on a simple belief: everyone deserves a safe, reliable place to keep their digital life. In a world that runs on data, your photos, documents and memories deserve the best protection there is.</p>
+                    <p style="color: #718096; font-size: 1.1rem; line-height: 1.8;">Our team brings together engineers and security experts from some of the world's top tech companies, all working to build the safest, easiest-to-use cloud storage platform.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #667eea, #764ba2); border-radius: 20px; padding: 60px; text-align: center; color: white;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">☁️</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 10px;">Security first</h3>
+                    <p style="opacity: 0.9;">Keeping your data safe is our top priority</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px;">
+        <div class="container">
+            <h2 class="section-title">By the numbers</h2>
+            <div class="about-stats">
+                <div>
+                    <div style="font-size: 3rem; font-weight: 700; color: #667eea;">2021</div>
+                    <p style="color: #718096;">Founded</p>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 700; color: #667eea;">15+</div>
+                    <p style="color: #718096;">Team members</p>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 700; color: #667eea;">50K+</div>
+                    <p style="color: #718096;">Registered users</p>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 700; color: #667eea;">99.9%</div>
+                    <p style="color: #718096;">Service uptime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding: 80px 20px; background: #f7fafc;">
+        <div class="container">
+            <h2 class="section-title">Get in touch</h2>
+            <div style="max-width: 600px; margin: 50px auto 0; text-align: center;">
+                <p style="color: #718096; margin-bottom: 30px;">Have a question or a suggestion? We'd love to hear from you.</p>
+                <div style="display: flex; flex-direction: column; gap: 20px;">
+                    <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                        <strong>📧 Email</strong>
+                        <p style="color: #718096; margin-top: 5px;">support@clouddrive.com</p>
+                    </div>
+                    <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                        <strong>📍 Address</strong>
+                        <p style="color: #718096; margin-top: 5px;">100 Harbor Street, San Francisco, CA 94105</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PlayHub - Free online casual games. Nothing to download, just click and play.">
+    <meta name="keywords" content="casual games,online games,free games,browser games,HTML5 games">
+    <meta name="author" content="PlayHub">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <title>PlayHub - Free Online Casual Games</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🕹️</span>
+                <span>PlayHub</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="index.html#games">Hot</a></li>
+                <li><a href="index.html#new">New</a></li>
+                <li><a href="index.html#categories">Genres</a></li>
+                <li><a href="index.html#leaderboard">Rankings</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search games...">
+                    <button>🔍</button>
+                </div>
+                <a href="pages/login.html" class="btn btn-primary">Sign in</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-badge">🎉 New games every day</div>
+                <h1>Free online games.<br>Click and play!</h1>
+                <p>No downloads, no installs. Hundreds of hand-picked casual games are waiting for you: puzzle, action, adventure, strategy and more. There's something for everyone!</p>
+                <div class="hero-actions">
+                    <a href="#games" class="btn btn-primary btn-lg">Start playing</a>
+                    <a href="index.html#categories" class="btn btn-outline btn-lg">Browse genres</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">800+</span>
+                        <span class="stat-label">Curated games</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">150K+</span>
+                        <span class="stat-label">Active players</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">Free to play</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-games">
+                    <div class="float-game" style="--delay: 0s; --color: #ff6b6b;">🎮</div>
+                    <div class="float-game" style="--delay: 0.5s; --color: #4ecdc4;">🎯</div>
+                    <div class="float-game" style="--delay: 1s; --color: #ffe66d;">🏆</div>
+                    <div class="float-game" style="--delay: 1.5s; --color: #95e1d3;">🎲</div>
+                    <div class="float-game" style="--delay: 2s; --color: #f38181;">🎪</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+            <div class="container">
+                <div class="categories-scroll">
+                    <a href="#" class="category-pill active">
+                        <span>🔥</span> Hot
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🧩</span> Puzzle
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>⚡</span> Action
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🏎️</span> Racing
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🎯</span> Shooting
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🏀</span> Sports
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🎭</span> Dress-Up
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🍳</span> Cooking
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>🃏</span> Card Games
+                    </a>
+                    <a href="#" class="category-pill">
+                        <span>♟️</span> Board Games
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Games -->
+        <section id="games" class="featured-games">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🔥 Trending Now</h2>
+                    <a href="#" class="see-all">See all →</a>
+                </div>
+                <div class="featured-grid">
+                    <div class="featured-card large">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <div class="play-overlay">
+                                <span class="play-btn">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <span class="game-category">Puzzle</span>
+                            <h3>Gumdrop Match</h3>
+                            <div class="game-meta">
+                                <span class="plays">🎮 12K plays</span>
+                                <span class="rating">⭐ 4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #f093fb, #f5576c);"></div>
+                        <div class="game-info">
+                            <span class="game-category">Action</span>
+                            <h3>Fruit Slice Dojo</h3>
+                            <div class="game-meta">
+                                <span class="plays">🎮 8.9K plays</span>
+                                <span class="rating">⭐ 4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #4facfe, #00f2fe);"></div>
+                        <div class="game-info">
+                            <span class="game-category">Racing</span>
+                            <h3>Turbo Streets</h3>
+                            <div class="game-meta">
+                                <span class="plays">🎮 7.6K plays</span>
+                                <span class="rating">⭐ 4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #43e97b, #38f9d7);"></div>
+                        <div class="game-info">
+                            <span class="game-category">Adventure</span>
+                            <h3>Lost Jungle Trek</h3>
+                            <div class="game-meta">
+                                <span class="plays">🎮 6.8K plays</span>
+                                <span class="rating">⭐ 4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="featured-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #fa709a, #fee140);"></div>
+                        <div class="game-info">
+                            <span class="game-category">Cooking</span>
+                            <h3>Bistro Rush</h3>
+                            <div class="game-meta">
+                                <span class="plays">🎮 9.2K plays</span>
+                                <span class="rating">⭐ 4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Games -->
+        <section class="new-games" id="new">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🆕 Just Added</h2>
+                    <a href="#" class="see-all">See all →</a>
+                </div>
+                <div class="games-grid">
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                            <span class="new-badge">NEW</span>
+                        </div>
+                        <h3>Dreamy Bubble Pop</h3>
+                        <span class="game-tag">Puzzle</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);"></div>
+                        <h3>Super Dash Runner</h3>
+                        <span class="game-tag">Action</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #d299c2, #fef9d7);"></div>
+                        <h3>Princess Style Studio</h3>
+                        <span class="game-tag">Dress-Up</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #89f7fe, #66a6ff);"></div>
+                        <h3>Sunken Treasure</h3>
+                        <span class="game-tag">Adventure</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #fddb92, #d1fdff);"></div>
+                        <h3>Sunny Acres Farm</h3>
+                        <span class="game-tag">Simulation</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #c1dfc4, #deecdd);"></div>
+                        <h3>Garden Siege</h3>
+                        <span class="game-tag">Strategy</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #fbc2eb, #a6c1ee);"></div>
+                        <h3>Piano Steps 2</h3>
+                        <span class="game-tag">Music</span>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-thumb" style="background: linear-gradient(135deg, #ff9a9e, #fecfef);"></div>
+                        <h3>Slingshot Flock</h3>
+                        <span class="game-tag">Puzzle</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Game Categories Section -->
+        <section class="category-section" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>🎯 Browse by Genre</h2>
+                </div>
+                <div class="category-grid">
+                    <a href="#" class="category-card" style="--bg-color: #ff6b6b;">
+                        <div class="category-icon">🧩</div>
+                        <h3>Puzzle</h3>
+                        <span>520 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg-color: #4ecdc4;">
+                        <div class="category-icon">⚡</div>
+                        <h3>Action</h3>
+                        <span>380 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg-color: #ffe66d;">
+                        <div class="category-icon">🏎️</div>
+                        <h3>Racing</h3>
+                        <span>245 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg-color: #95e1d3;">
+                        <div class="category-icon">🎭</div>
+                        <h3>Dress-Up</h3>
+                        <span>312 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg-color: #dfe6e9;">
+                        <div class="category-icon">🍳</div>
+                        <h3>Cooking</h3>
+                        <span>186 games</span>
+                    </a>
+                    <a href="#" class="category-card" style="--bg-color: #fab1a0;">
+                        <div class="category-icon">🏀</div>
+                        <h3>Sports</h3>
+                        <span>156 games</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard -->
+        <section class="leaderboard" id="leaderboard">
+            <div class="container">
+                <div class="leaderboard-grid">
+                    <div class="leaderboard-card">
+                        <div class="card-header">
+                            <h3>🏆 Most Played Today</h3>
+                        </div>
+                        <ul class="rank-list">
+                            <li class="rank-item">
+                                <span class="rank gold">1</span>
+                                <div class="rank-info">
+                                    <h4>Gumdrop Match</h4>
+                                    <span>1,250 playing</span>
+                                </div>
+                            </li>
+                            <li class="rank-item">
+                                <span class="rank silver">2</span>
+                                <div class="rank-info">
+                                    <h4>Fruit Slice Dojo</h4>
+                                    <span>890 playing</span>
+                                </div>
+                            </li>
+                            <li class="rank-item">
+                                <span class="rank bronze">3</span>
+                                <div class="rank-info">
+                                    <h4>Turbo Streets</h4>
+                                    <span>720 playing</span>
+                                </div>
+                            </li>
+                            <li class="rank-item">
+                                <span class="rank">4</span>
+                                <div class="rank-info">
+                                    <h4>Jelly Jam Match</h4>
+                                    <span>580 playing</span>
+                                </div>
+                            </li>
+                            <li class="rank-item">
+                                <span class="rank">5</span>
+                                <div class="rank-info">
+                                    <h4>2048</h4>
+                                    <span>460 playing</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="leaderboard-card">
+                        <div class="card-header">
+                            <h3>⭐ Top Players</h3>
+                        </div>
+                        <ul class="player-list">
+                            <li class="player-item">
+                                <span class="rank gold">1</span>
+                                <div class="player-avatar">🦊</div>
+                                <div class="player-info">
+                                    <h4>GameWizard</h4>
+                                    <span>1,234,567 pts</span>
+                                </div>
+                            </li>
+                            <li class="player-item">
+                                <span class="rank silver">2</span>
+                                <div class="player-avatar">🐼</div>
+                                <div class="player-info">
+                                    <h4>HappyPlayer</h4>
+                                    <span>987,654 pts</span>
+                                </div>
+                            </li>
+                            <li class="player-item">
+                                <span class="rank bronze">3</span>
+                                <div class="player-avatar">🐯</div>
+                                <div class="player-info">
+                                    <h4>LittleRanger</h4>
+                                    <span>876,543 pts</span>
+                                </div>
+                            </li>
+                            <li class="player-item">
+                                <span class="rank">4</span>
+                                <div class="player-avatar">🐰</div>
+                                <div class="player-info">
+                                    <h4>MrBunny</h4>
+                                    <span>765,432 pts</span>
+                                </div>
+                            </li>
+                            <li class="player-item">
+                                <span class="rank">5</span>
+                                <div class="player-avatar">🦁</div>
+                                <div class="player-info">
+                                    <h4>LionHeart</h4>
+                                    <span>654,321 pts</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Join the PlayHub Community</h2>
+                    <p>Create an account to save your progress and compete with friends!</p>
+                    <a href="pages/register.html" class="btn btn-white btn-lg">Sign up free</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🕹️</span>
+                        <span>PlayHub</span>
+                    </a>
+                    <p>Free online games you can play in one click.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Games</h4>
+                    <a href="index.html#games">Popular Games</a>
+                    <a href="index.html#new">New Games</a>
+                    <a href="index.html#leaderboard">Rankings</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Genres</h4>
+                    <a href="index.html#categories">Puzzle Games</a>
+                    <a href="index.html#categories">Action Games</a>
+                    <a href="index.html#categories">Racing Games</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <a href="pages/help.html">Help Center</a>
+                    <a href="pages/about.html#contact">Contact Us</a>
+                    <a href="pages/privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PlayHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

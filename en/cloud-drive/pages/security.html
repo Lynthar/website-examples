@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="How CloudDrive protects your data: encryption in transit and at rest, access controls, compliance and vulnerability response.">
+    <title>Security - CloudDrive</title>
+    <link rel="icon" href="../favicon.ico">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                </svg>
+                <span>CloudDrive</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html" class="btn btn-outline">Log in</a>
+                <a href="register.html" class="btn btn-primary">Sign up free</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px 60px; text-align: center;">
+        <div class="container">
+            <h1 style="font-size: 2.8rem; margin-bottom: 16px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Security at CloudDrive</h1>
+            <p style="font-size: 1.15rem; color: #718096; max-width: 680px; margin: 0 auto;">Security isn't a feature. It's the starting point for every decision we make. Here's what we do to protect your data.</p>
+        </div>
+    </section>
+    <section style="padding: 60px 20px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">Encryption in transit</h3>
+                    <p style="color: #718096; line-height: 1.7;">All traffic between our apps and servers uses TLS 1.3, with HSTS and certificate pinning enabled.</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">Encryption at rest</h3>
+                    <p style="color: #718096; line-height: 1.7;">Files are split into chunks and stored with AES-256 encryption. Keys are held in a separate key management service and rotated regularly.</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">End-to-end encryption</h3>
+                    <p style="color: #718096; line-height: 1.7;">When you turn it on, keys are generated and stored only on your devices, so our servers can't decrypt your files.</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">Account protection</h3>
+                    <p style="color: #718096; line-height: 1.7;">Two-step verification with authenticator apps (TOTP) or hardware security keys, alerts for sign-ins from new locations, and a list of active sessions you can review and sign out of at any time.</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">Infrastructure</h3>
+                    <p style="color: #718096; line-height: 1.7;">Deployed across multiple availability zones with daily off-site backups. Every critical operation is logged and independently audited.</p>
+                </div>
+                <div style="background: white; padding: 28px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                    <h3 style="font-size: 1.15rem; margin-bottom: 10px; color: #1a202c;">Compliance</h3>
+                    <p style="color: #718096; line-height: 1.7;">Certified to ISO 27001 and SOC 2 Type II. Enterprise customers can request our audit reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section style="padding: 60px 20px; background: #f7fafc;">
+        <div class="container">
+            <h2 class="section-title">Reporting a vulnerability</h2>
+            <p style="color: #718096; max-width: 680px; margin: 24px auto 0; text-align: center; line-height: 1.8;">If you find a security issue, please email <strong>security@clouddrive.com</strong>. We'll confirm receipt within 24 hours and credit you publicly once it's fixed. Please don't disclose the issue publicly before then.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 CloudDrive. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
